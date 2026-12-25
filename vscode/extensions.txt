@@ -1,7 +1,5 @@
 aaron-bond.better-comments
-adpyke.codesnap
 amlovey.shaderlabvscodefree
-antfu.browse-lite
 antfu.vite
 anthropic.claude-code
 bradlc.vscode-tailwindcss
@@ -10,7 +8,6 @@ christian-kohler.path-intellisense
 clinyong.vscode-css-modules
 davidanson.vscode-markdownlint
 dbaeumer.vscode-eslint
-dsznajder.es7-react-js-snippets
 eamodio.gitlens
 esbenp.prettier-vscode
 expo.vscode-expo-tools
@@ -19,7 +16,6 @@ formulahendry.docker-explorer
 foxundermoon.shell-format
 hediet.debug-visualizer
 jeff-hykin.better-cpp-syntax
-k--kato.docomment
 kleber-swf.unity-code-snippets
 kuscamara.remove-unused-imports
 mikestead.dotenv
@@ -38,8 +34,8 @@ ms-vscode.cpptools
 ms-vscode.powershell
 ms-vscode-remote.remote-containers
 msjsdiag.vscode-react-native
-njpwerner.autodocstring
 openai.chatgpt
+openai.codex-audio
 pkief.material-icon-theme
 pranaygp.vscode-css-peek
 redhat.vscode-yaml
