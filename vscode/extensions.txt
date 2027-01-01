@@ -9,6 +9,7 @@ clinyong.vscode-css-modules
 davidanson.vscode-markdownlint
 dbaeumer.vscode-eslint
 eamodio.gitlens
+editorconfig.editorconfig
 esbenp.prettier-vscode
 expo.vscode-expo-tools
 formulahendry.code-runner
